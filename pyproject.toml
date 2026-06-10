@@ -1,0 +1,22 @@
+[project]
+name = "network_vision"
+version = "0.1.0"
+authors = ["Network Vision Team <info@example.com>"]
+description = "Network Vision desktop application for local network discovery, monitoring, and visual mapping."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: System :: Networking",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://example.com/network-vision"
+Source = "https://github.com/yefreezero-code/skills-copilot-codespaces-vscode"
+
+[build-system]
+requires = ["setuptools>=67.0.0","wheel"]
+build-backend = "setuptools.build_meta"
